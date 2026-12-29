@@ -9,7 +9,8 @@
 
 I'm LLM Algorithm Engineer at **ByteDance**. I work on pre-training model evaluation and AI data security.
 
-📝 **Paper Radar:** [Daily LLM / Agent / RL paper notes](https://momomoxiaobai.github.io/paper-radar/)
+📝 **Paper Radar:** [Daily LLM / Agent / RL paper notes](https://momomoxiaobai.github.io/paper-radar/) <br>
+🎮 **3DGameAgentBench (Contributor):** [Multi-turn 3D game benchmark for coding agents](https://github.com/suyoumo/3DGameAgentBench)
 
 ### 🎯 Research Interests
 
@@ -96,6 +97,7 @@ I'm LLM Algorithm Engineer at **ByteDance**. I work on pre-training model evalua
 
 - **[AIGeeksGroup/PresentAgent](https://github.com/AIGeeksGroup/PresentAgent)** — official code and demo for our EMNLP 2025 demo paper, with the **Doc2Present** dataset released on [Hugging Face](https://huggingface.co/datasets/AIGeeksGroup/Doc2Present).
 - **[infly-ai/INF-MLLM](https://github.com/infly-ai/INF-MLLM)** ⭐ 250+ — open-source multimodal LLMs for SOTA visual-language understanding and advanced document intelligence; developed during my internship at Infinigence AI (无限光年), where the layout-aware parsing work above was born.
+- **[suyoumo/3DGameAgentBench](https://github.com/suyoumo/3DGameAgentBench)** — contributor to a multi-turn benchmark evaluating coding agents under changing 3D game requirements, with the paper on [arXiv](https://arxiv.org/abs/2612.41291) and leaderboard on the [Project Page](https://3dgameagentbench.github.io/).
 
 ---
 
